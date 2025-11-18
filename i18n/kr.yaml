@@ -1,0 +1,30 @@
+- id: blogTitle
+  translation: 최신 소식
+- id: readMore
+  translation: 더 보기
+- id: viewAllPost
+  translation: 모두 읽기
+- id: share
+  translation: 공유
+- id: story
+  translation: 스토리
+- id: authorsPosts
+  translation: 작가 게시물
+- id: all
+  translation: All
+- id: about
+  translation: 우리?
+- id: services
+  translation: 서비스
+- id: portfolio
+  translation: 포트폴리오
+- id: team
+  translation: 팀
+- id: pricing
+  translation: 단가
+- id: blog
+  translation: 블로그
+- id: contact
+  translation: 연락처
+- id: themefisher
+  translation: Themefisher
